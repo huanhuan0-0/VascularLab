@@ -1,0 +1,27 @@
+# Local binaries, virtual environments, model weights, and sample CT volumes
+apps/
+envs/
+models/
+data/
+
+# Heavy / patient-specific generated outputs
+demos/outputs/totalseg_example/
+demos/outputs/example_ct_dicom_anon/
+demos/outputs/aorta_run_*/
+*.stl
+*.nii
+*.nii.gz
+*.dcm
+*.exe
+*.msi
+*.zip
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
