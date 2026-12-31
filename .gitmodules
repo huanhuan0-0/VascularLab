@@ -1,0 +1,141 @@
+[submodule "repos/01_aorta_vascular_imaging/ADetect"]
+	path = repos/01_aorta_vascular_imaging/ADetect
+	url = https://github.com/MIC-DKFZ/ADetect.git
+[submodule "repos/01_aorta_vascular_imaging/Automated_Aortic_Stent_Endpoint_Localisation_in_CT_Scans"]
+	path = repos/01_aorta_vascular_imaging/Automated_Aortic_Stent_Endpoint_Localisation_in_CT_Scans
+	url = https://github.com/hillesshadi/Automated_Aortic_Stent_Endpoint_Localisation_in_CT_Scans.git
+[submodule "repos/01_aorta_vascular_imaging/CarotidAnalyzer"]
+	path = repos/01_aorta_vascular_imaging/CarotidAnalyzer
+	url = https://github.com/PepeEulzer/CarotidAnalyzer.git
+[submodule "repos/01_aorta_vascular_imaging/carotid-segmentation"]
+	path = repos/01_aorta_vascular_imaging/carotid-segmentation
+	url = https://github.com/MIAGroupUT/carotid-segmentation.git
+[submodule "repos/01_aorta_vascular_imaging/cbDice"]
+	path = repos/01_aorta_vascular_imaging/cbDice
+	url = https://github.com/PengchengShi1220/cbDice.git
+[submodule "repos/01_aorta_vascular_imaging/Comprehensive-Segmentation-of-Type-A-Aortic-Dissection-with-Clinically-oriented-Evaluation"]
+	path = repos/01_aorta_vascular_imaging/Comprehensive-Segmentation-of-Type-A-Aortic-Dissection-with-Clinically-oriented-Evaluation
+	url = https://github.com/XiaoweiXu/Comprehensive-Segmentation-of-Type-A-Aortic-Dissection-with-Clinically-oriented-Evaluation.git
+[submodule "repos/01_aorta_vascular_imaging/CSV-2026-Baseline"]
+	path = repos/01_aorta_vascular_imaging/CSV-2026-Baseline
+	url = https://github.com/dndins/CSV-2026-Baseline.git
+[submodule "repos/01_aorta_vascular_imaging/Dataset_Type-B-Aortic-Dissection"]
+	path = repos/01_aorta_vascular_imaging/Dataset_Type-B-Aortic-Dissection
+	url = https://github.com/XiaoweiXu/Dataset_Type-B-Aortic-Dissection.git
+[submodule "repos/01_aorta_vascular_imaging/morphMan"]
+	path = repos/01_aorta_vascular_imaging/morphMan
+	url = https://github.com/KVSlab/morphMan.git
+[submodule "repos/01_aorta_vascular_imaging/SlicerExtension-VMTK"]
+	path = repos/01_aorta_vascular_imaging/SlicerExtension-VMTK
+	url = https://github.com/vmtk/SlicerExtension-VMTK.git
+[submodule "repos/01_aorta_vascular_imaging/TotalSegmentator"]
+	path = repos/01_aorta_vascular_imaging/TotalSegmentator
+	url = https://github.com/wasserth/TotalSegmentator.git
+[submodule "repos/01_aorta_vascular_imaging/Vessel-Centerline-Extraction"]
+	path = repos/01_aorta_vascular_imaging/Vessel-Centerline-Extraction
+	url = https://github.com/jackyko1991/Vessel-Centerline-Extraction.git
+[submodule "repos/01_aorta_vascular_imaging/vesselFM"]
+	path = repos/01_aorta_vascular_imaging/vesselFM
+	url = https://github.com/bwittmann/vesselFM.git
+[submodule "repos/01_aorta_vascular_imaging/vmtk"]
+	path = repos/01_aorta_vascular_imaging/vmtk
+	url = https://github.com/vmtk/vmtk.git
+[submodule "repos/02_hemodynamics_biomech/AAA-WSS-neural-surrogate"]
+	path = repos/02_hemodynamics_biomech/AAA-WSS-neural-surrogate
+	url = https://github.com/PatRyg99/AAA-WSS-neural-surrogate.git
+[submodule "repos/02_hemodynamics_biomech/AneuPy"]
+	path = repos/02_hemodynamics_biomech/AneuPy
+	url = https://github.com/mdeluci/AneuPy.git
+[submodule "repos/02_hemodynamics_biomech/SimVascular"]
+	path = repos/02_hemodynamics_biomech/SimVascular
+	url = https://github.com/SimVascular/SimVascular.git
+[submodule "repos/02_hemodynamics_biomech/SlicerSimVascular"]
+	path = repos/02_hemodynamics_biomech/SlicerSimVascular
+	url = https://github.com/SimVascular/SlicerSimVascular.git
+[submodule "repos/02_hemodynamics_biomech/svOneDSolver"]
+	path = repos/02_hemodynamics_biomech/svOneDSolver
+	url = https://github.com/SimVascular/svOneDSolver.git
+[submodule "repos/02_hemodynamics_biomech/svZeroDSolver"]
+	path = repos/02_hemodynamics_biomech/svZeroDSolver
+	url = https://github.com/SimVascular/svZeroDSolver.git
+[submodule "repos/02_hemodynamics_biomech/TBAD-CFD-Visualization"]
+	path = repos/02_hemodynamics_biomech/TBAD-CFD-Visualization
+	url = https://github.com/jmessou/TBAD-CFD-Visualization.git
+[submodule "repos/02_hemodynamics_biomech/wss_mri_calculator"]
+	path = repos/02_hemodynamics_biomech/wss_mri_calculator
+	url = https://github.com/EdwardFerdian/wss_mri_calculator.git
+[submodule "repos/03_endovascular_robotics_ultrasound/cathaction"]
+	path = repos/03_endovascular_robotics_ultrasound/cathaction
+	url = https://github.com/airvlab/cathaction.git
+[submodule "repos/03_endovascular_robotics_ultrasound/Embodied-Intelligence-in-Endovascular-Robot-Navigation"]
+	path = repos/03_endovascular_robotics_ultrasound/Embodied-Intelligence-in-Endovascular-Robot-Navigation
+	url = https://github.com/Metaphysicist0/Embodied-Intelligence-in-Endovascular-Robot-Navigation.git
+[submodule "repos/03_endovascular_robotics_ultrasound/path_planning_for_FEVAR"]
+	path = repos/03_endovascular_robotics_ultrasound/path_planning_for_FEVAR
+	url = https://github.com/jianqingzheng/path_planning_for_FEVAR.git
+[submodule "repos/03_endovascular_robotics_ultrasound/stEVE"]
+	path = repos/03_endovascular_robotics_ultrasound/stEVE
+	url = https://github.com/lkarstensen/stEVE.git
+[submodule "repos/03_endovascular_robotics_ultrasound/UltraBot"]
+	path = repos/03_endovascular_robotics_ultrasound/UltraBot
+	url = https://github.com/LeapLabTHU/UltraBot.git
+[submodule "repos/04_general_imaging_ai/MedSAM2"]
+	path = repos/04_general_imaging_ai/MedSAM2
+	url = https://github.com/bowang-lab/MedSAM2.git
+[submodule "repos/04_general_imaging_ai/nnUNet"]
+	path = repos/04_general_imaging_ai/nnUNet
+	url = https://github.com/MIC-DKFZ/nnUNet.git
+[submodule "repos/04_general_imaging_ai/pyradiomics"]
+	path = repos/04_general_imaging_ai/pyradiomics
+	url = https://github.com/AIM-Harvard/pyradiomics.git
+[submodule "repos/04_general_imaging_ai/SlicerNNInteractive"]
+	path = repos/04_general_imaging_ai/SlicerNNInteractive
+	url = https://github.com/coendevente/SlicerNNInteractive.git
+[submodule "repos/04_general_imaging_ai/tutorials"]
+	path = repos/04_general_imaging_ai/tutorials
+	url = https://github.com/Project-MONAI/tutorials.git
+[submodule "repos/05_viewers_dicom/dicom-anonymizer"]
+	path = repos/05_viewers_dicom/dicom-anonymizer
+	url = https://github.com/KitwareMedical/dicom-anonymizer.git
+[submodule "repos/05_viewers_dicom/Viewers"]
+	path = repos/05_viewers_dicom/Viewers
+	url = https://github.com/OHIF/Viewers.git
+[submodule "repos/05_viewers_dicom/voxplane"]
+	path = repos/05_viewers_dicom/voxplane
+	url = https://github.com/junforge-dev/voxplane.git
+[submodule "repos/06_clinical_ai_llm/clinical-calculator"]
+	path = repos/06_clinical_ai_llm/clinical-calculator
+	url = https://github.com/JuneYaooo/clinical-calculator.git
+[submodule "repos/06_clinical_ai_llm/MedAgentBench"]
+	path = repos/06_clinical_ai_llm/MedAgentBench
+	url = https://github.com/stanfordmlgroup/MedAgentBench.git
+[submodule "repos/06_clinical_ai_llm/medgemma"]
+	path = repos/06_clinical_ai_llm/medgemma
+	url = https://github.com/Google-Health/medgemma.git
+[submodule "repos/06_clinical_ai_llm/medvault"]
+	path = repos/06_clinical_ai_llm/medvault
+	url = https://github.com/cwdaniel/medvault.git
+[submodule "repos/06_clinical_ai_llm/QASystemOnMedicalKG"]
+	path = repos/06_clinical_ai_llm/QASystemOnMedicalKG
+	url = https://github.com/liuhuanyong/QASystemOnMedicalKG.git
+[submodule "repos/07_awesome_lists/Awesome-AI4Med"]
+	path = repos/07_awesome_lists/Awesome-AI4Med
+	url = https://github.com/FreedomIntelligence/Awesome-AI4Med.git
+[submodule "repos/07_awesome_lists/Awesome-Surgical-Video-Understanding"]
+	path = repos/07_awesome_lists/Awesome-Surgical-Video-Understanding
+	url = https://github.com/isyangshu/Awesome-Surgical-Video-Understanding.git
+[submodule "repos/07_awesome_lists/MedLLMsPracticalGuide"]
+	path = repos/07_awesome_lists/MedLLMsPracticalGuide
+	url = https://github.com/AI-in-Health/MedLLMsPracticalGuide.git
+[submodule "repos/07_awesome_lists/Project-Imaging-X"]
+	path = repos/07_awesome_lists/Project-Imaging-X
+	url = https://github.com/uni-medical/Project-Imaging-X.git
+[submodule "repos/07_awesome_lists/SAM4MIS"]
+	path = repos/07_awesome_lists/SAM4MIS
+	url = https://github.com/YichiZhang98/SAM4MIS.git
+[submodule "repos/07_awesome_lists/SOTA-MedSeg"]
+	path = repos/07_awesome_lists/SOTA-MedSeg
+	url = https://github.com/JunMa11/SOTA-MedSeg.git
+[submodule "repos/08_other_fun/NeuroKit"]
+	path = repos/08_other_fun/NeuroKit
+	url = https://github.com/neuropsychology/NeuroKit.git
